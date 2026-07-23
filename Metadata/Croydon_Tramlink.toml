@@ -1,0 +1,13 @@
+author = 'Oxalin'
+country_code = 'GB'
+description = "Entire Croydon Tramlink Network"
+display_name = 'Croydon Tramlink'
+doc_files = [ 'Croydon_Tramlink.md' ]
+factual = true
+img_files = [ 'Croydon_Tramlink.bmp' ]
+name = 'Croydon_Tramlink'
+release_date = '2026-01-14'
+rly_file = 'Croydon_Tramlink.rly'
+ssn_files = [ 'Croydon_Tramlink_Initial_Session.ssn']
+ttb_files = [ 'Croydon_Tramlink_2026-01-27.ttb' ]
+version = '1.0.0'
