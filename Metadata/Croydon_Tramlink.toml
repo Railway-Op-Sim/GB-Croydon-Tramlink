@@ -4,6 +4,7 @@ description = "Entire Croydon Tramlink Network"
 display_name = 'Croydon Tramlink'
 doc_files = [ 'Croydon_Tramlink.md' ]
 factual = true
+year = 2026
 img_files = [ 'Croydon_Tramlink.bmp' ]
 name = 'Croydon_Tramlink'
 release_date = '2026-01-14'
