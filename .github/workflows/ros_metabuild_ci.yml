@@ -1,4 +1,4 @@
-name: ROS Metadata Build
+name: RailOS Metadata Build
 
 on:
   push:
@@ -9,6 +9,8 @@ jobs:
   collect-metadata:
     name: Create or Update Project Metadata File
     runs-on: ubuntu-latest
+    permissions:
+     contents: write
     container:
       image: artemisbeta/railwayopsim-ci:latest
       env:
